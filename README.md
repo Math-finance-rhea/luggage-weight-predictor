@@ -6,16 +6,21 @@ Author: Xirui Gong
 
 ## Project Overview
 
-Packing for a flight often raises one important question:
+This project was inspired by a practical problem I experienced as an international student.
 
-**Will my suitcase exceed the airline weight limit?**
+Whenever I packed my luggage before flying home, I often worried about exceeding the airline baggage weight limit, especially when I did not have access to a luggage scale.
 
-This project builds a modular luggage weight prediction tool using Python.
+Instead of waiting until arriving at the airport to find out whether my suitcase was overweight, I wanted to explore whether the total luggage weight could be estimated in advance using information that is easy to observe, such as:
 
-Instead of requiring the user to know the exact weight of every item in advance, the program estimates the weight of supported item categories using observable features, calibrated models, and real-product reference data.
+- book dimensions and page count
+- clothing type
+- shoe type and materials
+- electronics category
+- baggage allowance
 
-The project combines practical travel planning with mathematical modelling, feature engineering, model validation, and Python programming.
+This idea gradually developed into the **Luggage Weight Predictor**, a modular Python program that combines physical modelling, feature-based prediction, calibrated models, and real-product reference data.
 
+The goal is not to replace an actual scale, but to provide a practical estimate that can help travellers plan their luggage more confidently before going to the airport.
 ---
 
 ## Features
@@ -551,31 +556,6 @@ Possible future improvements include:
 - additional luggage item categories
 - automatic product specification lookup
 - improved model comparison
-
----
-
-## Why This Project Was Built
-
-The project started from a simple practical question:
-
-**Can luggage weight be estimated when a physical scale is not available?**
-
-The first version was a basic luggage weight calculator.
-
-During development, the project gradually moved away from assigning arbitrary average weights and toward using observable product characteristics and real-world reference data.
-
-This led to several modelling approaches:
-
-- physical modelling
-- feature-based modelling
-- parameter calibration
-- model validation
-- unseen testing
-- reference-based estimation
-
-The final program combines mathematical modelling with a practical Python application.
-
-It also demonstrates how a simple everyday problem can gradually develop into a structured computational modelling project.
 
 ---
 
